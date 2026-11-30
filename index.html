@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>W Capital | Dubai Real Estate</title>
+
+    <meta name="description" content="Discover exceptional properties and real estate opportunities in Dubai with W Capital Real Estate.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">W</span>
+
+        <span>
+            <strong>W CAPITAL</strong>
+            <small>REAL ESTATE</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle"
+            onclick="toggleMenu()"
+            aria-label="Toggle navigation">
+        ☰
+    </button>
+
+    <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="areas.html">Areas</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="nav-button">Contact ↗</a>
+    </nav>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <span class="eyebrow">
+            DUBAI REAL ESTATE · EST. 2007
+        </span>
+
+        <h1>
+            Discover a Place
+            <em>To Belong.</em>
+        </h1>
+
+        <p>
+            Explore exceptional properties,
+            discover remarkable locations,
+            and find new opportunities in Dubai.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="buy.html" class="button gold-button">
+                Explore Properties ↗
+            </a>
+
+            <a href="about.html" class="hero-link">
+                Discover W Capital
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="hero-bottom">
+        <span>01</span>
+        <span class="line"></span>
+        <span>PROPERTY · PEOPLE · POSSIBILITIES</span>
+    </div>
+
+</section>
+
+
+<!-- PROPERTY SEARCH -->
+
+<section class="search-box">
+
+    <div class="search-heading">
+
+        <div>
+            <span class="eyebrow">FIND YOUR PROPERTY</span>
+            <h2>What Are You Looking For?</h2>
+        </div>
+
+        <span class="search-number">01 / SEARCH</span>
+
+    </div>
+
+    <div class="search-grid">
+
+        <div>
+            <label>I'm looking to</label>
+
+            <select id="interest">
+                <option value="Buy">Buy</option>
+                <option value="Rent">Rent</option>
+                <option value="Sell">Sell</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Property Type</label>
+
+            <select id="type">
+                <option value="Any Type">Any Type</option>
+                <option value="Apartment">Apartment</option>
+                <option value="Villa">Villa</option>
+                <option value="Townhouse">Townhouse</option>
+                <option value="Commercial">Commercial</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Preferred Location</label>
+
+            <input
+                type="text"
+                id="location"
+                placeholder="Enter an area in Dubai">
+        </div>
+
+        <button onclick="searchProperty()">
+            Search ↗
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- INTRODUCTION -->
+
+<section class="introduction section">
+
+    <div class="intro-label">
+        <span class="eyebrow">01 — ABOUT W CAPITAL</span>
+    </div>
+
+    <div class="intro-content">
+
+        <h2>
+            More Than Property.
+            <em>A Better Perspective.</em>
+        </h2>
+
+        <div class="intro-description">
+
+            <p>
+                W Capital Real Estate Broker L.L.C.
+                is a Dubai-based real estate brokerage
+                dedicated to helping clients discover
+                property opportunities.
+            </p>
+
+            <p>
+                Through professional guidance and
+                personalized service, we help make
+                every property journey more informed
+                and straightforward.
+            </p>
+
+            <a href="about.html" class="text-link">
+                Learn More About Us ↗
+            </a>
+
+        </div>
+
+    </div>
+
+    <div class="stats">
+
+        <div>
+            <strong>2007</strong>
+            <span>Established</span>
+        </div>
+
+        <div>
+            <strong>Dubai</strong>
+            <span>Our Market</span>
+        </div>
+
+        <div>
+            <strong>W Capital</strong>
+            <span>Real Estate</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURED PROPERTIES -->
+
+<section class="properties section" id="properties">
+
+    <div class="section-top">
+
+        <div>
+            <span class="eyebrow">02 — PROPERTY COLLECTION</span>
+
+            <h2>
+                Discover Our
+                <em>Properties.</em>
+            </h2>
+        </div>
+
+        <a href="buy.html" class="text-link">
+            View All Properties ↗
+        </a>
+
+    </div>
+
+    <div class="property-grid">
+
+        <article class="property-card">
+
+            <div class="property-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85"
+                    alt="Luxury villa interior"
+                    loading="lazy">
+            </div>
+
+            <div class="property-info">
+
+                <span>RESIDENTIAL</span>
+
+                <h3>Luxury Villas</h3>
+
+                <p>Dubai · UAE</p>
+
+                <a href="buy.html">Explore Properties ↗</a>
+
+            </div>
+
+        </article>
+
+
+        <article class="property-card">
+
+            <div class="property-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=85"
+                    alt="Modern apartment interior"
+                    loading="lazy">
+            </div>
+
+            <div class="property-info">
+
+                <span>APARTMENTS</span>
+
+                <h3>Modern Living</h3>
+
+                <p>Dubai · UAE</p>
+
+                <a href="buy.html">Explore Properties ↗</a>
+
+            </div>
+
+        </article>
+
+
+        <article class="property-card">
+
+            <div class="property-image">
+                <img
+                    src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1000&q=85"
+                    alt="Contemporary luxury property"
+                    loading="lazy">
+            </div>
+
+            <div class="property-info">
+
+                <span>INVESTMENT</span>
+
+                <h3>Prime Opportunities</h3>
+
+                <p>Dubai · UAE</p>
+
+                <a href="buy.html">Explore Properties ↗</a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- AREAS -->
+
+<section class="areas-section">
+
+    <div class="areas-heading">
+
+        <span class="eyebrow">03 — EXPLORE DUBAI</span>
+
+        <h2>
+            Find Your Place
+            <em>In Dubai.</em>
+        </h2>
+
+        <p>
+            Discover the character, lifestyle,
+            and opportunities of Dubai's
+            remarkable neighbourhoods.
+        </p>
+
+        <a href="areas.html" class="text-link">
+            Explore All Areas ↗
+        </a>
+
+    </div>
+
+    <div class="areas-grid">
+
+        <a href="areas.html" class="area-card area-large">
+
+            <img
+                src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=85"
+                alt="Dubai skyline"
+                loading="lazy">
+
+            <div class="area-overlay"></div>
+
+            <div class="area-info">
+                <span>01 / DUBAI</span>
+                <h3>Downtown Dubai</h3>
+                <b>Explore Area ↗</b>
+            </div>
+
+        </a>
+
+
+        <a href="areas.html" class="area-card">
+
+            <img
+                src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1000&q=85"
+                alt="Waterfront lifestyle"
+                loading="lazy">
+
+            <div class="area-overlay"></div>
+
+            <div class="area-info">
+                <span>02 / DUBAI</span>
+                <h3>Waterfront Living</h3>
+                <b>Explore Area ↗</b>
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="services-section section">
+
+    <div class="services-image">
+
+        <img
+            src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+            alt="Modern luxury property"
+            loading="lazy">
+
+    </div>
+
+    <div class="services-content">
+
+        <span class="eyebrow">04 — OUR EXPERTISE</span>
+
+        <h2>
+            Your Property Goals.
+            <em>Our Expertise.</em>
+        </h2>
+
+        <p>
+            Professional real estate services
+            designed to support your property
+            journey in Dubai.
+        </p>
+
+        <div class="service-list">
+
+            <a href="services.html">
+                <span>01</span>
+                Buying & Selling
+                <b>↗</b>
+            </a>
+
+            <a href="services.html">
+                <span>02</span>
+                Property Leasing
+                <b>↗</b>
+            </a>
+
+            <a href="services.html">
+                <span>03</span>
+                Investment Opportunities
+                <b>↗</b>
+            </a>
+
+            <a href="services.html">
+                <span>04</span>
+                Property Consultancy
+                <b>↗</b>
+            </a>
+
+        </div>
+
+        <a href="services.html" class="text-link">
+            Discover Our Services ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- MARKET INSIGHTS -->
+
+<section class="insights section">
+
+    <div class="section-top">
+
+        <div>
+            <span class="eyebrow">05 — MARKET INSIGHTS</span>
+
+            <h2>
+                Knowledge That
+                <em>Moves You Forward.</em>
+            </h2>
+        </div>
+
+        <a href="contact.html" class="text-link">
+            Contact Our Team ↗
+        </a>
+
+    </div>
+
+    <div class="insights-grid">
+
+        <article class="insight-card">
+
+            <span>MARKET KNOWLEDGE</span>
+
+            <h3>
+                Understand Dubai's
+                Property Market
+            </h3>
+
+            <p>
+                Get in touch with our team
+                to discuss property opportunities.
+            </p>
+
+            <a href="contact.html">Learn More ↗</a>
+
+        </article>
+
+
+        <article class="insight-card">
+
+            <span>PROPERTY GUIDANCE</span>
+
+            <h3>
+                Making Informed
+                Property Decisions
+            </h3>
+
+            <p>
+                Explore your options with
+                professional real estate guidance.
+            </p>
+
+            <a href="contact.html">Learn More ↗</a>
+
+        </article>
+
+
+        <article class="insight-card">
+
+            <span>INVESTMENT</span>
+
+            <h3>
+                Discover New
+                Opportunities
+            </h3>
+
+            <p>
+                Speak with our team about
+                your property investment goals.
+            </p>
+
+            <a href="contact.html">Learn More ↗</a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- CTA -->
+
+<section class="cta">
+
+    <div class="cta-overlay"></div>
+
+    <div class="cta-content">
+
+        <span class="eyebrow">
+            YOUR NEXT CHAPTER STARTS HERE
+        </span>
+
+        <h2>
+            The Right Property.
+            <em>The Right Perspective.</em>
+        </h2>
+
+        <a href="contact.html" class="button gold-button">
+            Speak With Our Team ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="contact section">
+
+    <div class="contact-info">
+
+        <span class="eyebrow">06 — GET IN TOUCH</span>
+
+        <h2>
+            Let's Talk
+            <em>Property.</em>
+        </h2>
+
+        <p>
+            Whether you are buying, renting,
+            selling, or exploring opportunities,
+            our team is ready to assist.
+        </p>
+
+        <div class="contact-details">
+
+            <p>Dubai, United Arab Emirates</p>
+
+            <a href="tel:+971501151118">
+                +971 50 115 1118
+            </a>
+
+            <a href="mailto:Walid.alzarooni@gmail.com">
+                Email Our Team ↗
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <form id="contactForm">
+
+        <label>Your Name</label>
+        <input
+            type="text"
+            id="name"
+            required
+            placeholder="Full Name">
+
+        <label>Email Address</label>
+        <input
+            type="email"
+            id="email"
+            required
+            placeholder="Email Address">
+
+        <label>Subject</label>
+
+        <select id="subject">
+            <option>Buying a Property</option>
+            <option>Renting a Property</option>
+            <option>Selling a Property</option>
+            <option>General Enquiry</option>
+        </select>
+
+        <label>Your Message</label>
+
+        <textarea
+            id="message"
+            rows="4"
+            placeholder="Write your message..."></textarea>
+
+        <button type="submit" class="button black-button">
+            Send Message ↗
+        </button>
+
+    </form>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-top">
+
+        <a href="index.html" class="logo footer-logo">
+
+            <span class="logo-icon">W</span>
+
+            <span>
+                <strong>W CAPITAL</strong>
+                <small>REAL ESTATE</small>
+            </span>
+
+        </a>
+
+        <h3>
+            Discover More.
+            <br>Live Better.
+        </h3>
+
+    </div>
+
+
+    <div class="footer-links">
+
+        <div>
+            <h4>Explore</h4>
+            <a href="buy.html">Buy</a>
+            <a href="rent.html">Rent</a>
+            <a href="areas.html">Areas</a>
+        </div>
+
+        <div>
+            <h4>Company</h4>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div>
+            <h4>Contact</h4>
+            <a href="tel:+971501151118">Call Us</a>
+            <a href="mailto:Walid.alzarooni@gmail.com">Email Us</a>
+            <span>Dubai, UAE</span>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 W Capital Real Estate Broker L.L.C.
+        </p>
+
+        <p>
+            Dubai, United Arab Emirates
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

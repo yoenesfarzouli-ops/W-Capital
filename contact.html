@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us | W Capital Real Estate</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .contact-page {
+            padding: 100px 7%;
+        }
+
+        .contact-intro {
+            max-width: 750px;
+            margin-bottom: 55px;
+        }
+
+        .contact-intro h1 {
+            font-family: var(--serif);
+            font-size: clamp(42px, 7vw, 75px);
+            line-height: 1.15;
+            margin: 20px 0;
+        }
+
+        .contact-intro h1 em {
+            color: var(--gold);
+        }
+
+        .contact-intro p {
+            color: var(--gray);
+            font-size: 17px;
+            line-height: 1.8;
+        }
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 50px;
+            align-items: start;
+        }
+
+        .contact-details {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .contact-box {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 25px;
+        }
+
+        .contact-box span {
+            color: var(--gold);
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .contact-box h3 {
+            font-family: var(--serif);
+            font-size: 24px;
+            margin: 12px 0;
+        }
+
+        .contact-box p {
+            color: var(--gray);
+            margin-bottom: 18px;
+            overflow-wrap: anywhere;
+        }
+
+        .contact-action {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            background: var(--gold);
+            color: #fff;
+            padding: 14px 22px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 15px;
+            min-height: 48px;
+        }
+
+        .contact-action:hover {
+            background: var(--gold-dark);
+        }
+
+        .contact-form {
+            background: var(--card);
+            border: 1px solid var(--border);
+            padding: 35px;
+        }
+
+        .contact-form h2 {
+            font-family: var(--serif);
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 9px;
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid var(--border);
+            background: var(--background);
+            color: var(--black);
+            font-family: var(--sans);
+            font-size: 15px;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--gold);
+        }
+
+        .form-group textarea {
+            min-height: 140px;
+            resize: vertical;
+        }
+
+        .submit-button {
+            width: 100%;
+            border: none;
+            cursor: pointer;
+            background: var(--gold);
+            color: white;
+            padding: 17px;
+            font-size: 16px;
+            font-weight: 700;
+            border-radius: 5px;
+        }
+
+        .submit-button:hover {
+            background: var(--gold-dark);
+        }
+
+        @media (max-width: 768px) {
+            .contact-page {
+                padding: 65px 6%;
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .contact-form {
+                padding: 23px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header class="header">
+
+    <a href="index.html" class="logo">
+        <span class="logo-icon">W</span>
+        <span>
+            <strong>W CAPITAL</strong>
+            <small>REAL ESTATE</small>
+        </span>
+    </a>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <nav id="nav">
+        <a href="index.html">Home</a>
+        <a href="buy.html">Buy</a>
+        <a href="rent.html">Rent</a>
+        <a href="areas.html">Areas</a>
+        <a href="about.html">About Us</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html" class="nav-button active-link">Contact ↗</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="contact-page">
+
+        <div class="contact-intro">
+
+            <span class="eyebrow">GET IN TOUCH</span>
+
+            <h1>
+                Let's Start
+                <em>A Conversation.</em>
+            </h1>
+
+            <p>
+                Whether you are looking to buy, sell or rent
+                a property in Dubai, our team is ready to
+                hear about your requirements.
+                Get in touch with W Capital today.
+            </p>
+
+        </div>
+
+
+        <div class="contact-layout">
+
+            <!-- CONTACT DETAILS -->
+
+            <div class="contact-details">
+
+                <div class="contact-box">
+
+                    <span>01 · CALL US</span>
+
+                    <h3>Speak With Our Team</h3>
+
+                    <p>Contact us directly by phone.</p>
+
+                    <a href="tel:+971501151118" class="contact-action">
+                        Call Now ↗
+                    </a>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <span>02 · EMAIL US</span>
+
+                    <h3>Send Us An Email</h3>
+
+                    <p>Walid.alzarooni@gmail.com</p>
+
+                    <a href="mailto:Walid.alzarooni@gmail.com" class="contact-action">
+                        Send Email ↗
+                    </a>
+
+                </div>
+
+
+                <div class="contact-box">
+
+                    <span>03 · OUR LOCATION</span>
+
+                    <h3>Dubai, UAE</h3>
+
+                    <p>
+                        W Capital Real Estate Broker L.L.C.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- CONTACT FORM -->
+
+            <form class="contact-form" id="contactForm">
+
+                <h2>Send An Enquiry</h2>
+
+                <div class="form-group">
+
+                    <label for="name">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                   
